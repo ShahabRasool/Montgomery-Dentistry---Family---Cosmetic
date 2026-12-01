@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Montgomery Dentistry | Family &amp; Cosmetic Dentist in Montgomery, AL</title>
+  <meta name="description" content="Montgomery Dentistry — family and cosmetic dental care with a personal touch at 4790 Woodmere Boulevard, Montgomery, AL. Now accepting new patients. Call (334) 279-0760.">
+  <meta property="og:title" content="Montgomery Dentistry — Family dental care with a personal touch">
+  <meta property="og:image" content="https://montgomerydentistry.com/wp-content/uploads/2023/05/hero-image-01a.webp">
+  <meta name="theme-color" content="#0e1020">
+  <link rel="icon" href="https://montgomerydentistry.com/wp-content/uploads/2020/02/montgomery-dentistry-logo.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="https://montgomerydentistry.com/wp-content/uploads/2023/05/hero-image-01a.webp">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink:  { DEFAULT: '#0e1020', 800: '#171a30', 700: '#22263f', 500: '#4b5070', 400: '#6b7090' },
+            peri: { 50: '#f3f4ff', 100: '#e7e9ff', 200: '#cfd3ff', 400: '#9aa1ff', 500: '#7c83ff', 600: '#5f66f0' },
+            lime: { 300: '#e4fb8f', 400: '#d4f75a', 500: '#bfe63a' },
+            mist: '#f5f6fa'
+          },
+          fontFamily: {
+            sans: ['Geist', 'system-ui', 'sans-serif'],
+            serif: ['"Instrument Serif"', 'Georgia', 'serif']
+          },
+          boxShadow: {
+            soft: '0 30px 60px -30px rgba(14,16,32,.35)',
+            glass: '0 10px 40px -12px rgba(14,16,32,.25)'
+          }
+        }
+      }
+    }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "Montgomery Dentistry",
+    "url": "https://montgomerydentistry.com/",
+    "logo": "https://montgomerydentistry.com/wp-content/uploads/2020/02/montgomery-dentistry-logo.svg",
+    "image": "https://montgomerydentistry.com/wp-content/uploads/2023/05/hero-image-01a.webp",
+    "telephone": "+1-334-279-0760",
+    "address": { "@type": "PostalAddress", "streetAddress": "4790 Woodmere Boulevard", "addressLocality": "Montgomery", "addressRegion": "AL", "postalCode": "36106", "addressCountry": "US" },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday"], "opens": "08:00", "closes": "17:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "09:00", "closes": "17:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "08:00", "closes": "15:30" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "08:00", "closes": "12:00" }
+    ],
+    "employee": [
+      { "@type": "Person", "name": "Dr. Amy Morrison Anderson", "jobTitle": "Dentist" },
+      { "@type": "Person", "name": "Dr. Jay L. Robertson", "jobTitle": "Dentist" },
+      { "@type": "Person", "name": "Dr. John A. Buettner", "jobTitle": "Dentist" }
+    ]
+  }
+  </script>
+
+  <style>
+    .js .reveal { opacity: 0; transform: translateY(32px); transition: opacity 1s cubic-bezier(.16,.84,.24,1), transform 1s cubic-bezier(.16,.84,.24,1); transition-delay: var(--d, 0ms); }
+    .js .reveal.in { opacity: 1; transform: none; }
+    .marquee { animation: marquee 40s linear infinite; }
+    @keyframes marquee { to { transform: translateX(-50%); } }
+    .float-a { animation: floatA 7s ease-in-out infinite; }
+    .float-b { animation: floatA 8s ease-in-out -3s infinite; }
+    @keyframes floatA { 50% { transform: translateY(-10px); } }
+    .no-bar { scrollbar-width: none; } .no-bar::-webkit-scrollbar { display: none; }
+    .grain { background-image: radial-gradient(rgba(255,255,255,.06) 1px, transparent 1px); background-size: 22px 22px; }
+    /* Drawer + mega menu states */
+    #drawer { transition: visibility 0s linear .5s; }
+    #drawer.open { visibility: visible; transition: none; }
+    #drawerPanel { transform: translateX(100%); transition: transform .5s cubic-bezier(.16,.84,.24,1); }
+    #drawer.open #drawerPanel { transform: none; }
+    #drawerScrim { opacity: 0; transition: opacity .4s; }
+    #drawer.open #drawerScrim { opacity: 1; }
+    .drawer-item { opacity: 0; transform: translateX(24px); transition: opacity .5s, transform .5s cubic-bezier(.16,.84,.24,1); transition-delay: calc(var(--i) * 45ms + 120ms); }
+    #drawer.open .drawer-item { opacity: 1; transform: none; }
+    #mega { opacity: 0; transform: translateY(-8px); pointer-events: none; transition: opacity .25s, transform .25s; }
+    #mega.open { opacity: 1; transform: none; pointer-events: auto; }
+    .acc-body { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .35s ease; }
+    .acc-body.open { grid-template-rows: 1fr; }
+    .acc-body > div { overflow: hidden; }
+    .field:focus-within { border-color: #7c83ff; box-shadow: 0 0 0 4px rgba(124,131,255,.18); }
+    @media (prefers-reduced-motion: reduce) {
+      .js .reveal, .drawer-item { opacity: 1; transform: none; transition: none; }
+      .marquee, .float-a, .float-b { animation: none; }
+      #drawerPanel, #drawerScrim, #mega, .acc-body { transition: none; }
+      html { scroll-behavior: auto; }
+    }
+  </style>
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+
+<body class="bg-mist pb-20 font-sans text-ink antialiased overflow-x-clip selection:bg-lime-400 selection:text-ink lg:pb-0">
+
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[90] focus:rounded-full focus:bg-ink focus:px-5 focus:py-3 focus:text-white">Skip to content</a>
+
+  <!-- ===================== HEADER ===================== -->
+  <header id="top" class="fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-5 sm:pt-4">
+    <div id="navShell" class="relative mx-auto flex max-w-7xl items-center justify-between gap-3 rounded-full border border-white/60 bg-white/80 py-2 pl-4 pr-2 shadow-glass backdrop-blur-xl transition-all sm:pl-6">
+      <a href="https://montgomerydentistry.com/" aria-label="Montgomery Dentistry home" class="shrink-0">
+        <img src="https://montgomerydentistry.com/wp-content/uploads/2020/02/montgomery-dentistry-logo.svg" alt="Montgomery Dentistry — Family &amp; Cosmetic Dentistry" class="h-9 w-auto sm:h-11" width="200" height="44">
+      </a>
+
+      <!-- Desktop nav (lg+) -->
+      <nav aria-label="Main" class="hidden lg:block">
+        <ul class="flex items-center gap-1 text-[15px] font-medium text-ink-700">
+          <li><a href="#about" class="whitespace-nowrap rounded-full px-3 py-2.5 transition hover:bg-peri-50 hover:text-ink xl:px-4">About</a></li>
+          <li>
+            <button id="megaBtn" type="button" aria-expanded="false" aria-controls="mega" class="inline-flex items-center gap-1.5 whitespace-nowrap rounded-full px-3 py-2.5 xl:px-4 transition hover:bg-peri-50 hover:text-ink aria-expanded:bg-peri-50 aria-expanded:text-ink">
+              Services
+              <svg class="h-4 w-4 transition" id="megaCaret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </li>
+          <li><a href="#doctors" class="whitespace-nowrap rounded-full px-3 py-2.5 transition hover:bg-peri-50 hover:text-ink xl:px-4">Our Team</a></li>
+          <li><a href="#reviews" class="whitespace-nowrap rounded-full px-3 py-2.5 transition hover:bg-peri-50 hover:text-ink xl:px-4">Reviews</a></li>
+          <li><a href="https://montgomerydentistry.com/patient-forms/" class="whitespace-nowrap rounded-full px-3 py-2.5 transition hover:bg-peri-50 hover:text-ink xl:px-4">Patient Forms</a></li>
+          <li><a href="#blog" class="whitespace-nowrap rounded-full px-3 py-2.5 transition hover:bg-peri-50 hover:text-ink xl:px-4">Blog</a></li>
+        </ul>
+      </nav>
+
+      <div class="flex items-center gap-1.5 sm:gap-2">
+        <span class="open-pill hidden items-center gap-2 whitespace-nowrap rounded-full bg-mist px-3 py-2 text-xs font-semibold text-ink-700 2xl:inline-flex"></span>
+        <a href="tel:+13342790760" class="grid h-11 w-11 place-items-center whitespace-nowrap rounded-full border border-ink/10 text-ink transition hover:bg-peri-50 md:inline-flex md:w-auto md:gap-2 md:px-4 lg:grid lg:w-11 lg:px-0 2xl:inline-flex 2xl:w-auto 2xl:px-4" aria-label="Call (334) 279-0760">
+          <svg class="h-[18px] w-[18px] text-peri-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+          <span class="hidden text-[15px] font-semibold md:inline lg:hidden 2xl:inline">(334) 279-0760</span>
+        </a>
+        <a href="#book" class="hidden whitespace-nowrap rounded-full bg-ink px-6 py-3 text-[15px] font-semibold text-white transition hover:bg-peri-600 sm:inline-flex">Book a visit</a>
+        <button id="menuBtn" type="button" aria-expanded="false" aria-controls="drawer" class="group grid h-11 w-11 place-items-center rounded-full bg-ink text-white lg:hidden">
+          <span class="sr-only">Open menu</span>
+          <span class="flex w-5 flex-col items-end gap-[5px]"><span class="h-0.5 w-5 rounded bg-current"></span><span class="h-0.5 w-3.5 rounded bg-current transition-all group-hover:w-5"></span></span>
+        </button>
+      </div>
+
+      <!-- Mega menu (lg+) -->
+      <div id="mega" class="absolute left-0 right-0 top-[calc(100%+10px)] hidden rounded-[2rem] border border-white/60 bg-white p-3 shadow-soft lg:block" role="region" aria-label="Services menu">
+        <div class="grid grid-cols-12 gap-3">
+          <div id="megaGrid" class="col-span-8 grid grid-cols-2 gap-2"></div>
+          <a href="https://montgomerydentistry.com/services/emergency-dentistry/" class="group relative col-span-4 flex flex-col justify-between overflow-hidden rounded-3xl bg-ink p-7 text-white">
+            <div aria-hidden="true" class="absolute -right-16 -top-16 h-52 w-52 rounded-full bg-peri-500/40 blur-3xl"></div>
+            <div class="relative">
+              <p class="text-sm font-semibold text-lime-400">Dental emergency?</p>
+              <p class="mt-3 text-2xl font-semibold leading-tight tracking-tight">Toothache or a broken tooth? Call us right away.</p>
+            </div>
+            <p class="relative mt-8 inline-flex items-center gap-2 font-semibold">(334) 279-0760 <span class="transition group-hover:translate-x-1">→</span></p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== DRAWER (mobile + md) ===================== -->
+  <div id="drawer" class="invisible fixed inset-0 z-[60] lg:hidden" aria-hidden="true">
+    <div id="drawerScrim" class="absolute inset-0 bg-ink/50 backdrop-blur-sm" data-close></div>
+    <aside id="drawerPanel" role="dialog" aria-modal="true" aria-label="Site menu" class="absolute inset-y-0 right-0 flex w-full flex-col bg-white md:w-[440px] md:rounded-l-[2rem]">
+      <div class="flex items-center justify-between border-b border-ink/10 px-5 py-4">
+        <img src="https://montgomerydentistry.com/wp-content/uploads/2020/02/montgomery-dentistry-logo.svg" alt="Montgomery Dentistry" class="h-9 w-auto" width="180" height="36">
+        <button type="button" data-close class="grid h-11 w-11 place-items-center rounded-full bg-mist" aria-label="Close menu">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+
+      <div class="flex-1 overflow-y-auto px-5 py-5">
+        <div class="drawer-item mb-5 flex items-center gap-3 rounded-2xl bg-mist p-4" style="--i:0">
+          <span class="open-dot h-2.5 w-2.5 shrink-0 rounded-full bg-ink-400"></span>
+          <p class="open-text text-sm font-medium text-ink-700">Checking office hours…</p>
+        </div>
+
+        <nav aria-label="Mobile">
+          <ul class="divide-y divide-ink/10 text-[1.35rem] font-semibold tracking-tight">
+            <li class="drawer-item" style="--i:1"><a href="#about" class="flex items-center justify-between py-4">About us <span class="text-ink-400">→</span></a></li>
+            <li class="drawer-item" style="--i:2">
+              <button type="button" id="accBtn" aria-expanded="false" aria-controls="accBody" class="flex w-full items-center justify-between py-4 text-left">
+                Services
+                <span class="grid h-8 w-8 place-items-center rounded-full bg-mist"><svg id="accIcon" class="h-4 w-4 transition" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg></span>
+              </button>
+              <div id="accBody" class="acc-body"><div><ul id="accList" class="grid gap-2 pb-4 text-base font-medium"></ul></div></div>
+            </li>
+            <li class="drawer-item" style="--i:3"><a href="#doctors" class="flex items-center justify-between py-4">Our team <span class="text-ink-400">→</span></a></li>
+            <li class="drawer-item" style="--i:4"><a href="#reviews" class="flex items-center justify-between py-4">Reviews <span class="text-ink-400">→</span></a></li>
+            <li class="drawer-item" style="--i:5"><a href="https://montgomerydentistry.com/payment-options/" class="flex items-center justify-between py-4">Payment options <span class="text-ink-400">→</span></a></li>
+            <li class="drawer-item" style="--i:6"><a href="https://montgomerydentistry.com/patient-forms/" class="flex items-center justify-between py-4">Patient forms <span class="text-ink-400">→</span></a></li>
+            <li class="drawer-item" style="--i:7"><a href="#blog" class="flex items-center justify-between py-4">Blog <span class="text-ink-400">→</span></a></li>
+          </ul>
+        </nav>
+
+        <a href="https://maps.google.com/?q=4790+Woodmere+Boulevard,+Montgomery,+AL+36106" class="drawer-item mt-6 flex items-start gap-3 rounded-2xl border border-ink/10 p-4" style="--i:8">
+          <svg class="mt-0.5 h-5 w-5 shrink-0 text-peri-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <span class="text-sm leading-relaxed"><span class="font-semibold">4790 Woodmere Boulevard</span><br>Montgomery, AL 36106 · Get directions</span>
+        </a>
+      </div>
+
+      <div class="drawer-item grid grid-cols-2 gap-2 border-t border-ink/10 p-4" style="--i:9">
+        <a href="tel:+13342790760" class="rounded-full border border-ink/15 px-4 py-4 text-center font-semibold">Call us</a>
+        <a href="#book" data-close class="rounded-full bg-lime-400 px-4 py-4 text-center font-semibold text-ink">Book a visit</a>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Mobile/tablet quick-action bar -->
+  <nav aria-label="Quick actions" class="fixed inset-x-3 bottom-3 z-40 grid grid-cols-3 gap-1 rounded-full bg-ink p-1.5 text-sm font-semibold text-white shadow-glass lg:hidden">
+    <a href="tel:+13342790760" class="flex items-center justify-center gap-2 rounded-full py-3 hover:bg-white/10">
+      <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call
+    </a>
+    <a href="#book" class="flex items-center justify-center gap-2 rounded-full bg-lime-400 py-3 text-ink">
+      <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Book
+    </a>
+    <a href="https://maps.google.com/?q=4790+Woodmere+Boulevard,+Montgomery,+AL+36106" class="flex items-center justify-center gap-2 rounded-full py-3 hover:bg-white/10">
+      <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Directions
+    </a>
+  </nav>
+
+  <main id="main">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="relative px-3 pt-[5.5rem] sm:px-5 sm:pt-28">
+      <div class="relative mx-auto max-w-7xl overflow-hidden rounded-[2rem] bg-ink text-white sm:rounded-[2.5rem]">
+        <div aria-hidden="true" class="grain absolute inset-0"></div>
+        <div aria-hidden="true" class="absolute -left-40 -top-40 h-[520px] w-[520px] rounded-full bg-peri-500/30 blur-[120px]"></div>
+        <div aria-hidden="true" class="absolute -bottom-48 right-10 h-[420px] w-[420px] rounded-full bg-lime-400/15 blur-[120px]"></div>
+
+        <div class="relative grid gap-8 p-5 sm:p-10 lg:grid-cols-12 lg:gap-10 lg:p-14">
+          <!-- Copy -->
+          <div class="flex flex-col justify-center lg:col-span-6">
+            <div class="reveal flex flex-wrap gap-2">
+              <p class="inline-flex items-center gap-2 rounded-full bg-lime-400 px-4 py-2 text-sm font-semibold text-ink">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 5 5L20 7"/></svg>
+                Accepting new patients
+              </p>
+              <p class="open-pill inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm text-white/80 backdrop-blur"></p>
+            </div>
+            <h1 class="reveal mt-7 text-[clamp(2.6rem,6.2vw,5.4rem)] font-semibold leading-[0.98] tracking-[-0.035em] [text-wrap:balance]" style="--d:80ms">
+              Family dental care with a <span class="font-serif font-normal italic tracking-normal text-peri-200">personal touch.</span>
+            </h1>
+            <p class="reveal mt-6 max-w-xl text-base leading-relaxed text-white/70 sm:text-lg" style="--d:160ms">
+              Using the latest dental technology, our patients receive comfortable, convenient and affordable care — from a child's first check-up to a complete smile makeover.
+            </p>
+            <div class="reveal mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap" style="--d:240ms">
+              <a href="#book" class="group inline-flex items-center justify-between gap-3 rounded-full bg-lime-400 py-2 pl-7 pr-2 font-semibold text-ink transition hover:bg-lime-300 sm:justify-start">
+                Book an appointment
+                <span class="grid h-10 w-10 place-items-center rounded-full bg-ink text-lime-400 transition group-hover:rotate-[-45deg]">
+                  <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </span>
+              </a>
+              <a href="tel:+13342790760" class="inline-flex items-center justify-center gap-2 rounded-full border border-white/20 px-7 py-4 font-semibold text-white transition hover:bg-white hover:text-ink">
+                Call (334) 279-0760
+              </a>
+            </div>
+
+            <div class="reveal mt-10 flex flex-wrap items-center gap-4 border-t border-white/10 pt-7" style="--d:320ms">
+              <div class="flex -space-x-3">
+                <img src="https://montgomerydentistry.com/wp-content/uploads/2023/05/amy-anderson.webp" alt="Dr. Amy Anderson" class="h-12 w-12 rounded-full object-cover object-top ring-4 ring-ink" width="96" height="96">
+                <img src="https://montgomerydentistry.com/wp-content/uploads/2023/05/jay-robertson.webp" alt="Dr. Jay Robertson" class="h-12 w-12 rounded-full object-cover object-top ring-4 ring-ink" width="96" height="96">
+                <img src="https://montgomerydentistry.com/wp-content/uploads/2023/05/john-buettner.webp" alt="Dr. John A. Buettner" class="h-12 w-12 rounded-full object-cover object-top ring-4 ring-ink" width="96" height="96">
+              </div>
+              <p class="text-sm leading-snug text-white/70"><span class="font-semibold text-white">Dr. Anderson, Dr. Robertson &amp; Dr. Buettner</span><br>Three dentists, one caring family practice</p>
+            </div>
+          </div>
+
+          <!-- Picture composition -->
+          <div class="reveal relative lg:col-span-6" style="--d:120ms">
+            <div class="relative h-[360px] overflow-hidden rounded-[1.75rem] sm:h-[480px] lg:h-full lg:min-h-[560px]">
+              <img src="https://montgomerydentistry.com/wp-content/uploads/2023/05/hero-image-01a.webp" alt="The Montgomery Dentistry team smiling in the office"
+                   class="absolute inset-0 h-full w-full object-cover object-center" width="1600" height="1200" fetchpriority="high" decoding="async">
+              <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-t from-ink/70 via-ink/0 to-ink/10"></div>
+
+              <!-- Bottom glass info strip -->
+              <div class="absolute inset-x-3 bottom-3 grid grid-cols-2 gap-2 sm:inset-x-4 sm:bottom-4">
+                <div class="rounded-2xl border border-white/20 bg-white/15 p-4 text-white backdrop-blur-xl">
+                  <p class="text-3xl font-semibold tracking-tight sm:text-4xl">55<span class="text-lime-400">+</span></p>
+                  <p class="mt-1 text-xs text-white/80 sm:text-sm">years caring for Montgomery families</p>
+                </div>
+                <div class="rounded-2xl bg-white p-4 text-ink">
+                  <p class="text-3xl font-semibold tracking-tight sm:text-4xl">14</p>
+                  <p class="mt-1 text-xs text-ink-500 sm:text-sm">doctors, hygienists &amp; staff</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating inset photo (md+) -->
+            <div class="float-a absolute -left-6 top-10 hidden w-44 overflow-hidden rounded-3xl border-4 border-ink shadow-soft md:block lg:-left-10 xl:w-52">
+              <img src="https://montgomerydentistry.com/wp-content/uploads/2023/05/staff_docs.webp" alt="" class="aspect-[4/5] w-full object-cover" width="400" height="500" loading="lazy">
+            </div>
+
+            <!-- Floating quote (lg+) -->
+            <figure class="float-b absolute -right-3 top-6 hidden max-w-[240px] rounded-3xl bg-white p-5 text-ink shadow-soft xl:block">
+              <blockquote class="font-serif text-lg leading-snug">“I actually smile leaving the dentist office now.”</blockquote>
+              <figcaption class="mt-2 text-xs text-ink-500">Jerome Johnson, patient</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Hero info bar -->
+        <div class="relative grid border-t border-white/10 sm:grid-cols-3">
+          <a href="https://maps.google.com/?q=4790+Woodmere+Boulevard,+Montgomery,+AL+36106" class="flex items-center gap-4 px-5 py-5 transition hover:bg-white/5 sm:px-10">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-white/10 text-lime-400"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+            <span class="text-sm leading-snug"><span class="block text-white/60">Visit us</span><span class="font-semibold">4790 Woodmere Blvd, Montgomery</span></span>
+          </a>
+          <div class="flex items-center gap-4 border-t border-white/10 px-5 py-5 sm:border-l sm:border-t-0 sm:px-10">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-white/10 text-lime-400"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <span class="text-sm leading-snug"><span class="block text-white/60">Today's hours</span><span class="today-hours font-semibold">Mon–Tue 8 AM–5 PM</span></span>
+          </div>
+          <a href="tel:+13342790760" class="flex items-center gap-4 border-t border-white/10 px-5 py-5 transition hover:bg-white/5 sm:border-l sm:border-t-0 sm:px-10">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-white/10 text-lime-400"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span>
+            <span class="text-sm leading-snug"><span class="block text-white/60">Call the front desk</span><span class="font-semibold">(334) 279-0760</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MARQUEE ===================== -->
+    <div class="overflow-hidden py-10" aria-hidden="true">
+      <div class="marquee flex w-max items-center gap-8 whitespace-nowrap text-2xl font-medium text-ink-400 sm:text-3xl" id="marquee"></div>
+    </div>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section id="about" class="mx-auto max-w-7xl scroll-mt-28 px-5 pb-24 pt-6 md:pb-32">
+      <div class="grid gap-5 md:grid-cols-6 lg:grid-cols-12">
+        <div class="reveal flex flex-col justify-between rounded-[2rem] bg-white p-7 sm:p-10 md:col-span-6 lg:col-span-7">
+          <p class="text-sm font-semibold text-peri-600">Welcome to Montgomery Dentistry</p>
+          <h2 class="mt-5 text-[clamp(2rem,4vw,3.4rem)] font-semibold leading-[1.02] tracking-[-0.03em] [text-wrap:balance]">
+            A neighborhood practice that treats you <span class="font-serif font-normal italic tracking-normal">like family.</span>
+          </h2>
+          <div class="mt-8 grid gap-6 text-lg leading-relaxed text-ink-500 md:grid-cols-2">
+            <p>For more than 55 years our practice has cared for families across the Montgomery area — with unhurried visits, honest advice and a comfortable, relaxed office.</p>
+            <p>From your child's first check-up to veneers, implants or help in an emergency, our doctors walk you through every option before treatment begins.</p>
+          </div>
+          <a href="https://montgomerydentistry.com/our-staff/" class="group mt-10 inline-flex w-fit items-center gap-3 font-semibold">
+            Meet the whole team
+            <span class="grid h-10 w-10 place-items-center rounded-full bg-ink text-white transition group-hover:bg-peri-600"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+        </div>
+        <div class="reveal relative min-h-[320px] overflow-hidden rounded-[2rem] md:col-span-6 lg:col-span-5" style="--d:100ms">
+          <img src="https://montgomerydentistry.com/wp-content/uploads/2023/05/staff_docs.webp" alt="Dr. Amy Anderson, Dr. Jay Robertson and Dr. John A. Buettner outside Montgomery Dentistry" class="absolute inset-0 h-full w-full object-cover" width="1200" height="900" loading="lazy" decoding="async">
+        </div>
+        <div class="reveal rounded-[2rem] bg-peri-500 p-7 text-white md:col-span-3 lg:col-span-3"><p class="text-5xl font-semibold tracking-tight sm:text-6xl">55+</p><p class="mt-3 text-white/85">years of family dentistry in Montgomery</p></div>
+        <div class="reveal rounded-[2rem] bg-lime-400 p-7 md:col-span-3 lg:col-span-3" style="--d:80ms"><p class="text-5xl font-semibold tracking-tight sm:text-6xl">1986</p><p class="mt-3 text-ink-700">Dr. Buettner began practicing dentistry</p></div>
+        <div class="reveal rounded-[2rem] bg-ink p-7 text-white md:col-span-3 lg:col-span-3" style="--d:160ms"><p class="text-5xl font-semibold tracking-tight sm:text-6xl">14</p><p class="mt-3 text-white/70">doctors, hygienists &amp; staff</p></div>
+        <div class="reveal rounded-[2rem] bg-white p-7 md:col-span-3 lg:col-span-3" style="--d:240ms"><p class="text-5xl font-semibold tracking-tight sm:text-6xl">5</p><p class="mt-3 text-ink-500">areas of care under one roof</p></div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICES ===================== -->
+    <section id="services" class="scroll-mt-24 bg-ink text-white">
+      <div class="mx-auto max-w-7xl px-5 py-24 md:py-32">
+        <div class="flex flex-wrap items-end justify-between gap-6">
+          <h2 class="reveal max-w-2xl text-[clamp(2rem,4vw,3.4rem)] font-semibold leading-[1.02] tracking-[-0.03em] [text-wrap:balance]">
+            Complete care for <span class="font-serif font-normal italic tracking-normal text-peri-200">every smile</span> in the family.
+          </h2>
+          <a href="https://montgomerydentistry.com/services/" class="reveal rounded-full border border-white/20 px-6 py-3 font-semibold transition hover:bg-white hover:text-ink">View all services</a>
+        </div>
+        <div class="mt-14 grid gap-5 lg:grid-cols-12">
+          <div role="tablist" aria-label="Service categories" id="svcTabs" class="no-bar -mx-5 flex gap-2 overflow-x-auto px-5 lg:col-span-5 lg:mx-0 lg:flex-col lg:overflow-visible lg:px-0"></div>
+          <div id="svcPanel" role="tabpanel" class="rounded-[2rem] bg-white p-7 text-ink sm:p-10 lg:col-span-7" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== DOCTORS ===================== -->
+    <section id="doctors" class="mx-auto max-w-7xl scroll-mt-28 px-5 py-24 md:py-32">
+      <div class="flex flex-wrap items-end justify-between gap-6">
+        <h2 class="reveal max-w-2xl text-[clamp(2rem,4vw,3.4rem)] font-semibold leading-[1.02] tracking-[-0.03em] [text-wrap:balance]">Meet your <span class="font-serif font-normal italic tracking-normal">doctors.</span></h2>
+        <p class="reveal max-w-md text-lg text-ink-500">Experienced, local and invested in this community — the same faces you'll see at every visit.</p>
+      </div>
+      <div id="doctorGrid" class="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3"></div>
+    </section>
+
+    <!-- ===================== TEAM ===================== -->
+    <section id="team" class="bg-white py-24 md:py-32">
+      <div class="mx-auto max-w-7xl px-5">
+        <div class="flex flex-wrap items-end justify-between gap-6">
+          <h2 class="reveal max-w-2xl text-[clamp(2rem,4vw,3.4rem)] font-semibold leading-[1.02] tracking-[-0.03em] [text-wrap:balance]">The friendly team <span class="font-serif font-normal italic tracking-normal">behind your smile.</span></h2>
+          <div class="reveal flex gap-2">
+            <button id="teamPrev" type="button" aria-label="Previous team members" class="grid h-12 w-12 place-items-center rounded-full border border-ink/15 transition hover:bg-ink hover:text-white"><svg class="h-5 w-5 rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            <button id="teamNext" type="button" aria-label="Next team members" class="grid h-12 w-12 place-items-center rounded-full bg-ink text-white transition hover:bg-peri-600"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <div id="teamTrack" class="no-bar mt-12 flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth px-5 pb-4 sm:px-[max(1.25rem,calc((100vw-80rem)/2+1.25rem))]" tabindex="0" aria-label="Team members"></div>
+    </section>
+
+    <!-- ===================== REVIEWS ===================== -->
+    <section id="reviews" class="mx-auto max-w-7xl scroll-mt-28 px-5 py-24 md:py-32">
+      <div class="grid gap-5 lg:grid-cols-12">
+        <div class="reveal flex flex-col justify-between rounded-[2rem] bg-ink p-7 text-white sm:p-10 lg:col-span-4 lg:row-span-2">
+          <div>
+            <p class="text-sm font-semibold text-lime-400">Patient stories</p>
+            <h2 class="mt-5 text-[clamp(2rem,3.6vw,3rem)] font-semibold leading-[1.02] tracking-[-0.03em] [text-wrap:balance]">Smiles our patients are <span class="font-serif font-normal italic tracking-normal text-peri-200">proud to share.</span></h2>
+            <p class="mt-5 text-white/70">Real words from real Montgomery Dentistry patients.</p>
+          </div>
+          <div class="mt-10 flex gap-2">
+            <button id="revPrev" type="button" aria-label="Previous review" class="grid h-12 w-12 place-items-center rounded-full border border-white/20 transition hover:bg-white hover:text-ink md:hidden"><svg class="h-5 w-5 rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            <button id="revNext" type="button" aria-label="Next review" class="grid h-12 w-12 place-items-center rounded-full bg-lime-400 text-ink transition hover:bg-lime-300 md:hidden"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            <a href="#book" class="hidden rounded-full bg-lime-400 px-6 py-3.5 font-semibold text-ink transition hover:bg-lime-300 md:inline-flex">Book your visit</a>
+          </div>
+        </div>
+        <!-- Mobile: swipe carousel · md: 2-col grid · lg: bento -->
+        <div id="revTrack" class="no-bar -mx-5 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 md:mx-0 md:grid md:grid-cols-2 md:gap-5 md:overflow-visible md:px-0 lg:col-span-8"></div>
+      </div>
+    </section>
+
+    <!-- ===================== BOOKING ===================== -->
+    <section id="book" class="scroll-mt-24 px-3 sm:px-5">
+      <div class="relative mx-auto max-w-7xl overflow-hidden rounded-[2rem] bg-ink text-white sm:rounded-[2.5rem]">
+        <div aria-hidden="true" class="grain absolute inset-0"></div>
+        <div aria-hidden="true" class="absolute -left-32 -top-32 h-[480px] w-[480px] rounded-full bg-peri-500/40 blur-[120px]"></div>
+        <div aria-hidden="true" class="absolute -bottom-40 right-0 h-[420px] w-[420px] rounded-full bg-lime-400/20 blur-[120px]"></div>
+
+        <div class="relative grid gap-6 p-3 sm:p-6 lg:grid-cols-12 lg:gap-8 lg:p-10">
+
+          <!-- ===== Left: info rail ===== -->
+          <aside class="flex flex-col gap-5 p-3 sm:p-4 lg:col-span-4 lg:p-2">
+            <p class="inline-flex w-fit items-center gap-2 rounded-full bg-lime-400 px-4 py-2 text-sm font-semibold text-ink">
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 5 5L20 7"/></svg>
+              Yes, we are accepting new patients!
+            </p>
+            <h2 class="text-[clamp(2.2rem,4.4vw,3.6rem)] font-semibold leading-[1] tracking-[-0.035em] [text-wrap:balance]">Book your <span class="font-serif font-normal italic tracking-normal text-lime-300">appointment.</span></h2>
+            <p class="max-w-md text-lg text-white/70">Pick a service and a time that suits you. It takes about a minute.</p>
+
+            <!-- What happens next -->
+            <ol class="relative mt-2 space-y-5 border-l border-white/15 pl-6">
+              <li class="relative"><span class="absolute -left-[31px] top-0.5 grid h-3.5 w-3.5 place-items-center rounded-full bg-lime-400 ring-4 ring-ink"></span><p class="font-semibold">Send your request</p><p class="text-sm text-white/60">Choose a service, a preferred day and a time.</p></li>
+              <li class="relative"><span class="absolute -left-[31px] top-0.5 h-3.5 w-3.5 rounded-full bg-peri-400 ring-4 ring-ink"></span><p class="font-semibold">We call to confirm</p><p class="text-sm text-white/60">Our front desk confirms your exact appointment time.</p></li>
+              <li class="relative"><span class="absolute -left-[31px] top-0.5 h-3.5 w-3.5 rounded-full bg-white/40 ring-4 ring-ink"></span><p class="font-semibold">Fill in your forms</p><p class="text-sm text-white/60">Complete <a href="https://montgomerydentistry.com/patient-forms/" class="underline decoration-lime-400 underline-offset-4 hover:text-white">patient forms</a> at home to save time.</p></li>
+            </ol>
+
+            <!-- Hours (collapsible on small screens) -->
+            <details id="hoursBox" class="group rounded-3xl bg-white/[0.06] p-5 ring-1 ring-white/10">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-3">
+                <span class="font-semibold">Office hours</span>
+                <span class="flex items-center gap-2">
+                  <span class="open-pill inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1.5 text-xs font-semibold"></span>
+                  <svg class="h-4 w-4 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg>
+                </span>
+              </summary>
+              <dl id="hoursList" class="mt-3 divide-y divide-white/10 text-[15px]"></dl>
+            </details>
+
+            <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
+              <a href="tel:+13342790760" class="group flex items-center gap-4 rounded-3xl bg-white p-5 text-ink transition hover:bg-lime-300">
+                <span class="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-ink text-lime-400"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span>
+                <span><span class="block text-sm text-ink-500">Prefer to call?</span><span class="block text-lg font-semibold">(334) 279-0760</span></span>
+              </a>
+              <a href="https://montgomerydentistry.com/services/emergency-dentistry/" class="flex items-center gap-4 rounded-3xl bg-white/[0.06] p-5 ring-1 ring-white/10 transition hover:bg-white/10">
+                <span class="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-orange-400/15 text-orange-300"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 9v4M12 17h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></span>
+                <span><span class="block font-semibold">In pain right now?</span><span class="block text-sm text-white/60">Don't wait for a request — call us directly.</span></span>
+              </a>
+            </div>
+          </aside>
+
+          <!-- ===== Right: booking widget ===== -->
+          <div id="bookCard" class="scroll-mt-24 overflow-hidden rounded-[1.75rem] bg-white text-ink shadow-soft lg:col-span-8">
+            <!-- Progress header -->
+            <div class="border-b border-ink/10 px-5 pb-5 pt-6 sm:px-8">
+              <div class="flex items-center justify-between gap-4">
+                <p class="text-sm font-semibold text-ink-500">Step <span id="stepNum">1</span> of 4 · <span id="stepName" class="text-ink">Service</span></p>
+                <p class="hidden items-center gap-2 text-sm text-ink-500 sm:inline-flex"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>About 1 minute</p>
+              </div>
+              <div class="mt-4 grid grid-cols-4 gap-1.5" aria-hidden="true">
+                <span class="bar h-1.5 rounded-full bg-mist"><span class="block h-full w-0 rounded-full bg-peri-500 transition-all duration-500"></span></span>
+                <span class="bar h-1.5 rounded-full bg-mist"><span class="block h-full w-0 rounded-full bg-peri-500 transition-all duration-500"></span></span>
+                <span class="bar h-1.5 rounded-full bg-mist"><span class="block h-full w-0 rounded-full bg-peri-500 transition-all duration-500"></span></span>
+                <span class="bar h-1.5 rounded-full bg-mist"><span class="block h-full w-0 rounded-full bg-peri-500 transition-all duration-500"></span></span>
+              </div>
+            </div>
+
+            <form id="bookForm" class="px-5 py-7 sm:px-8 sm:py-8" novalidate>
+              <!-- Step 1: Service + patient type -->
+              <fieldset class="step min-w-0" data-step="0">
+                <legend class="text-2xl font-semibold tracking-tight sm:text-3xl">What can we help you with?</legend>
+                <div id="svcPick" class="mt-6 grid grid-cols-2 gap-3 md:grid-cols-3"></div>
+
+                <p class="mt-8 text-sm font-semibold">Are you a current patient? <span class="text-peri-600">*</span></p>
+                <div class="mt-3 inline-grid w-full grid-cols-2 gap-1 rounded-full bg-mist p-1 sm:w-auto">
+                  <label class="cursor-pointer"><input type="radio" name="patient" value="No, I'm not currently a patient." class="peer sr-only"><span class="block whitespace-nowrap rounded-full px-5 py-3 text-center text-sm font-semibold text-ink-500 transition peer-checked:bg-ink peer-checked:text-white peer-focus-visible:ring-4 peer-focus-visible:ring-peri-200">New patient</span></label>
+                  <label class="cursor-pointer"><input type="radio" name="patient" value="Yes, I'm a patient." class="peer sr-only"><span class="block whitespace-nowrap rounded-full px-5 py-3 text-center text-sm font-semibold text-ink-500 transition peer-checked:bg-ink peer-checked:text-white peer-focus-visible:ring-4 peer-focus-visible:ring-peri-200">Existing patient</span></label>
+                </div>
+              </fieldset>
+
+              <!-- Step 2: Date + time -->
+              <fieldset class="step hidden min-w-0" data-step="1">
+                <legend class="text-2xl font-semibold tracking-tight sm:text-3xl">Choose a preferred day &amp; time</legend>
+                <div class="mt-6 flex items-center justify-between gap-3">
+                  <p id="monthLabel" class="font-semibold"></p>
+                  <div class="flex gap-2">
+                    <button type="button" id="dPrev" class="grid h-10 w-10 place-items-center rounded-full border border-ink/15 transition hover:bg-mist disabled:opacity-30" aria-label="Earlier dates"><svg class="h-4 w-4 rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                    <button type="button" id="dNext" class="grid h-10 w-10 place-items-center rounded-full border border-ink/15 transition hover:bg-mist disabled:opacity-30" aria-label="Later dates"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                  </div>
+                </div>
+                <div id="dateStrip" class="no-bar -mx-5 mt-4 flex snap-x gap-2 overflow-x-auto scroll-smooth px-5 pb-1 sm:-mx-8 sm:px-8" role="radiogroup" aria-label="Preferred date"></div>
+
+                <div id="slotWrap" class="mt-8">
+                  <p class="text-sm text-ink-500">Select a date to see available times.</p>
+                </div>
+                <p class="mt-6 flex items-start gap-2 rounded-2xl bg-peri-50 px-4 py-3 text-sm text-ink-700">
+                  <svg class="mt-0.5 h-4 w-4 shrink-0 text-peri-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
+                  Times shown follow our office hours. The front desk will confirm the exact time with you.
+                </p>
+              </fieldset>
+
+              <!-- Step 3: Details -->
+              <fieldset class="step hidden min-w-0" data-step="2">
+                <legend class="text-2xl font-semibold tracking-tight sm:text-3xl">Your contact details</legend>
+                <div class="mt-6 grid gap-4 sm:grid-cols-2">
+                  <label class="field block rounded-2xl border border-ink/15 px-4 pb-2.5 pt-2 transition">
+                    <span class="text-xs font-semibold text-ink-500">First name <span class="text-peri-600">*</span></span>
+                    <input name="first" required autocomplete="given-name" class="block w-full bg-transparent text-base outline-none">
+                  </label>
+                  <label class="field block rounded-2xl border border-ink/15 px-4 pb-2.5 pt-2 transition">
+                    <span class="text-xs font-semibold text-ink-500">Last name <span class="text-peri-600">*</span></span>
+                    <input name="last" required autocomplete="family-name" class="block w-full bg-transparent text-base outline-none">
+                  </label>
+                  <label class="field block rounded-2xl border border-ink/15 px-4 pb-2.5 pt-2 transition">
+                    <span class="text-xs font-semibold text-ink-500">Phone <span class="text-peri-600">*</span></span>
+                    <input name="phone" type="tel" required autocomplete="tel" inputmode="tel" maxlength="14" class="block w-full bg-transparent text-base outline-none" placeholder="(334) 555-0123">
+                  </label>
+                  <label class="field block rounded-2xl border border-ink/15 px-4 pb-2.5 pt-2 transition">
+                    <span class="text-xs font-semibold text-ink-500">Email <span class="text-peri-600">*</span></span>
+                    <input name="email" type="email" required autocomplete="email" class="block w-full bg-transparent text-base outline-none" placeholder="you@email.com">
+                  </label>
+                  <label class="field block rounded-2xl border border-ink/15 px-4 pb-2.5 pt-2 transition sm:col-span-2">
+                    <span class="text-xs font-semibold text-ink-500">Anything we should know? <span class="font-normal">(optional)</span></span>
+                    <textarea name="notes" rows="3" maxlength="500" class="block w-full resize-none bg-transparent text-base outline-none" placeholder="E.g. sensitivity on the left side, or I'd like to bring my kids too"></textarea>
+                  </label>
+                </div>
+                <label class="mt-5 flex cursor-pointer items-start gap-3 text-sm text-ink-500">
+                  <input type="checkbox" name="consent" class="mt-0.5 h-5 w-5 shrink-0 rounded accent-[#5f66f0]">
+                  It's okay to contact me by phone or email about this request.
+                </label>
+              </fieldset>
+
+              <!-- Step 4: Review -->
+              <fieldset class="step hidden min-w-0" data-step="3">
+                <legend class="text-2xl font-semibold tracking-tight sm:text-3xl">Review your request</legend>
+                <div id="summary" class="mt-6 grid gap-3 sm:grid-cols-2"></div>
+              </fieldset>
+
+              <!-- Done state (design preview only) -->
+              <div id="doneState" class="hidden py-6 text-center">
+                <span class="mx-auto grid h-16 w-16 place-items-center rounded-full bg-peri-100 text-peri-600"><svg class="h-8 w-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg></span>
+                <h3 class="mt-5 text-2xl font-semibold tracking-tight">Design preview</h3>
+                <p class="mx-auto mt-3 max-w-md text-ink-500">This form isn't connected to the office yet, so your request was <strong class="text-ink">not sent</strong>. On the live site it will go straight to the front desk. To book today, please call us.</p>
+                <div class="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
+                  <a href="tel:+13342790760" class="rounded-full bg-ink px-7 py-4 font-semibold text-white transition hover:bg-peri-600">Call (334) 279-0760</a>
+                  <button type="button" id="restartBtn" class="rounded-full border border-ink/15 px-7 py-4 font-semibold transition hover:bg-mist">Start over</button>
+                </div>
+              </div>
+
+              <p id="formMsg" class="mt-6 hidden rounded-2xl px-4 py-3 text-sm font-medium" role="alert"></p>
+
+              <div id="formNav" class="mt-8 flex items-center justify-between gap-3 border-t border-ink/10 pt-6">
+                <button type="button" id="backBtn" class="invisible inline-flex items-center gap-2 rounded-full px-5 py-3.5 font-semibold text-ink-500 transition hover:bg-mist hover:text-ink">← Back</button>
+                <div class="flex items-center gap-4">
+                  <p id="miniSum" class="hidden max-w-[16rem] truncate text-sm text-ink-500 md:block"></p>
+                  <button type="submit" id="nextBtn" class="group inline-flex items-center gap-3 rounded-full bg-ink py-2 pl-7 pr-2 font-semibold text-white transition hover:bg-peri-600">
+                    <span id="nextLabel">Continue</span>
+                    <span class="grid h-10 w-10 place-items-center rounded-full bg-lime-400 text-ink transition group-hover:translate-x-0.5"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== STEPS ===================== -->
+    <section class="mx-auto max-w-7xl px-5 py-24 md:py-32">
+      <h2 class="reveal max-w-2xl text-[clamp(2rem,4vw,3.4rem)] font-semibold leading-[1.02] tracking-[-0.03em] [text-wrap:balance]">Before your <span class="font-serif font-normal italic tracking-normal">first visit.</span></h2>
+      <div class="mt-12 grid gap-5 md:grid-cols-2">
+        <a href="https://montgomerydentistry.com/patient-forms/" class="reveal group flex items-center gap-6 rounded-[2rem] bg-white p-7 transition hover:-translate-y-1 hover:shadow-soft sm:p-8">
+          <span class="grid h-16 w-16 shrink-0 place-items-center rounded-2xl bg-lime-300"><svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg></span>
+          <span><span class="block text-2xl font-semibold tracking-tight">Patient forms</span><span class="mt-1 block text-ink-500">Fill them in at home and save time at check-in.</span></span>
+          <span class="ml-auto hidden text-2xl transition group-hover:translate-x-1 sm:block">→</span>
+        </a>
+        <a href="https://montgomerydentistry.com/payment-options/" class="reveal group flex items-center gap-6 rounded-[2rem] bg-white p-7 transition hover:-translate-y-1 hover:shadow-soft sm:p-8" style="--d:100ms">
+          <span class="grid h-16 w-16 shrink-0 place-items-center rounded-2xl bg-peri-100 text-peri-600"><svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h4"/></svg></span>
+          <span><span class="block text-2xl font-semibold tracking-tight">Payment options</span><span class="mt-1 block text-ink-500">See how you can pay before the day of your visit.</span></span>
+          <span class="ml-auto hidden text-2xl transition group-hover:translate-x-1 sm:block">→</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===================== BLOG ===================== -->
+    <section id="blog" class="mx-auto max-w-7xl scroll-mt-28 px-5 pb-24 md:pb-32">
+      <div class="flex flex-wrap items-end justify-between gap-6">
+        <h2 class="reveal max-w-xl text-[clamp(2rem,4vw,3.4rem)] font-semibold leading-[1.02] tracking-[-0.03em]">Tips from <span class="font-serif font-normal italic tracking-normal">our blog</span></h2>
+        <a href="https://montgomerydentistry.com/blog/" class="reveal rounded-full border border-ink/15 bg-white px-6 py-3 font-semibold transition hover:bg-ink hover:text-white">All articles</a>
+      </div>
+      <div id="blogGrid" class="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-6"></div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="px-3 pb-3 sm:px-5 sm:pb-5">
+    <div class="relative mx-auto max-w-7xl overflow-hidden rounded-[2rem] bg-ink text-white sm:rounded-[2.5rem]">
+      <div aria-hidden="true" class="grain absolute inset-0"></div>
+      <div aria-hidden="true" class="absolute -bottom-40 -left-20 h-96 w-96 rounded-full bg-peri-500/30 blur-[120px]"></div>
+
+      <!-- Footer CTA -->
+      <div class="relative flex flex-col gap-8 border-b border-white/10 p-7 sm:p-12 md:flex-row md:items-end md:justify-between">
+        <h2 class="max-w-xl text-[clamp(2rem,4.4vw,3.6rem)] font-semibold leading-[1] tracking-[-0.035em] [text-wrap:balance]">Ready for a <span class="font-serif font-normal italic tracking-normal text-lime-400">brighter smile?</span></h2>
+        <div class="flex flex-col gap-3 sm:flex-row">
+          <a href="#book" class="whitespace-nowrap rounded-full bg-lime-400 px-7 py-4 text-center font-semibold text-ink transition hover:bg-lime-300">Book an appointment</a>
+          <a href="tel:+13342790760" class="whitespace-nowrap rounded-full border border-white/20 px-7 py-4 text-center font-semibold transition hover:bg-white hover:text-ink">(334) 279-0760</a>
+        </div>
+      </div>
+
+      <!-- Footer columns -->
+      <div class="relative grid gap-10 p-7 sm:grid-cols-2 sm:p-12 lg:grid-cols-12">
+        <div class="sm:col-span-2 lg:col-span-4">
+          <span class="inline-block rounded-2xl bg-white p-3"><img src="https://montgomerydentistry.com/wp-content/uploads/2020/02/montgomery-dentistry-logo.svg" alt="Montgomery Dentistry" class="h-10 w-auto" width="180" height="40" loading="lazy"></span>
+          <p class="mt-6 max-w-xs text-white/60">Family and cosmetic dental care with a personal touch, serving Montgomery for more than 55 years.</p>
+          <a href="https://maps.google.com/?q=4790+Woodmere+Boulevard,+Montgomery,+AL+36106" class="mt-6 inline-flex items-start gap-3 text-white/85 hover:text-white">
+            <svg class="mt-1 h-5 w-5 shrink-0 text-lime-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+            <address class="not-italic leading-relaxed">4790 Woodmere Boulevard<br>Montgomery, AL 36106</address>
+          </a>
+        </div>
+        <div class="lg:col-span-3">
+          <h3 class="font-semibold">Office hours</h3>
+          <dl id="footHours" class="mt-4 space-y-2 text-[15px] text-white/70"></dl>
+        </div>
+        <div class="lg:col-span-2">
+          <h3 class="font-semibold">Practice</h3>
+          <ul class="mt-4 space-y-2.5 text-white/70">
+            <li><a class="hover:text-white" href="https://montgomerydentistry.com/our-staff/">Our Team</a></li>
+            <li><a class="hover:text-white" href="https://montgomerydentistry.com/payment-options/">Payment Options</a></li>
+            <li><a class="hover:text-white" href="https://montgomerydentistry.com/patient-forms/">Patient Forms</a></li>
+            <li><a class="hover:text-white" href="https://montgomerydentistry.com/blog/">Blog</a></li>
+            <li><a class="hover:text-white" href="https://montgomerydentistry.com/contact/">Contact</a></li>
+          </ul>
+        </div>
+        <div class="lg:col-span-3">
+          <h3 class="font-semibold">Services</h3>
+          <ul class="mt-4 space-y-2.5 text-white/70">
+            <li><a class="hover:text-white" href="https://montgomerydentistry.com/services/cleaning-and-protection/">Cleaning &amp; Protection</a></li>
+            <li><a class="hover:text-white" href="https://montgomerydentistry.com/services/cosmetic-dentistry/">Cosmetic Dentistry</a></li>
+            <li><a class="hover:text-white" href="https://montgomerydentistry.com/services/emergency-dentistry/">Emergency Dentistry</a></li>
+            <li><a class="hover:text-white" href="https://montgomerydentistry.com/services/periodontal-disease/">Periodontal Disease</a></li>
+            <li><a class="hover:text-white" href="https://montgomerydentistry.com/services/restorations/">Restorations</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Big wordmark -->
+      <p aria-hidden="true" class="relative select-none overflow-hidden whitespace-nowrap px-5 text-center text-[13.5vw] font-semibold leading-[0.8] tracking-[-0.05em] text-white/[0.06] lg:text-[10.6rem]">Montgomery</p>
+
+      <div class="relative flex flex-col gap-3 border-t border-white/10 px-7 py-6 text-sm text-white/50 sm:flex-row sm:items-center sm:justify-between sm:px-12">
+        <p>© 2026 Montgomery Dentistry. All rights reserved.</p>
+        <a href="#top" class="inline-flex items-center gap-2 hover:text-white">Back to top <span class="grid h-8 w-8 place-items-center rounded-full bg-white/10">↑</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  {
+    const B = 'https://montgomerydentistry.com';
+    const U = p => `${B}/wp-content/uploads/${p}`;
+    const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const $ = s => document.querySelector(s), $$ = s => document.querySelectorAll(s);
+    const arrow = '<svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+
+    /* ---------- Services (exact URLs from /services/) ---------- */
+    const services = [
+      { t: 'Cleaning & Protection', i: 'cleaning', u: '/services/cleaning-and-protection/',
+        d: 'Routine exams, professional cleanings and digital X-rays that keep small problems from becoming big ones.',
+        s: [['Dental Exam','dental-exam'],['Professional Dental Cleaning','professional-dental-cleaning'],['Dental X-Rays','dental-x-rays']] },
+      { t: 'Cosmetic Dentistry', i: 'cosmetic', u: '/services/cosmetic-dentistry/',
+        d: 'Brighten, reshape and restore your smile with natural-looking porcelain and tooth-colored materials.',
+        s: [['Teeth Whitening','teeth-whitening'],['Porcelain Veneers','porcelain-veneers'],['Porcelain Crowns (Caps)','porcelain-crowns-caps'],['Porcelain Fixed Bridges','porcelain-fixed-bridges'],['White Composite Fillings','white-composite-fillings']] },
+      { t: 'Emergency Dentistry', i: 'emergency', u: '/services/emergency-dentistry/',
+        d: 'Severe toothache, a broken tooth or a knocked-out tooth? Call (334) 279-0760 right away — prompt care can save a tooth.', s: [] },
+      { t: 'Periodontal Disease', i: 'peridontal', u: '/services/periodontal-disease/',
+        d: 'Healthy gums support healthy teeth. We diagnose, treat and help you maintain gum health for the long term.',
+        s: [['Diagnosis','periodontal-disease-diagnosis'],['Treatment','periodontal-disease-treatment'],['Maintenance','periodontal-disease-maintenance']] },
+      { t: 'Restorations', i: 'restorations', u: '/services/restorations/',
+        d: 'Repair and replace damaged or missing teeth so you can eat, speak and smile with confidence.',
+        s: [['Dental Implants','dental-implants'],['Crowns (Caps)','crowns-caps'],['Fixed Bridges','fixed-bridges'],['Inlay Restorations','inlay-restorations'],['Onlay Restorations','onlay-restorations'],['Composite Fillings','composite-fillings'],['Root Canal Therapy','root-canal-therapy'],['Dentures & Partial Dentures','dentures-partial-dentures']] }
+    ];
+    const ico = s => U('2023/05/icon-service-' + s.i + '.svg');
+
+    // Tabs
+    const tabs = $('#svcTabs'), panel = $('#svcPanel');
+    tabs.innerHTML = services.map((s, n) => `
+      <button type="button" role="tab" id="tab-${n}" aria-controls="svcPanel" data-n="${n}"
+        class="svc-tab group flex shrink-0 items-center gap-4 rounded-2xl border border-white/10 px-5 py-4 text-left transition hover:bg-white/5 lg:w-full">
+        <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white p-2"><img src="${ico(s)}" alt="" class="h-full w-full object-contain" width="28" height="28"></span>
+        <span class="whitespace-nowrap text-lg font-medium">${esc(s.t)}</span>
+        <span class="ml-auto hidden opacity-40 lg:block">${arrow}</span>
+      </button>`).join('');
+    const show = n => {
+      const s = services[n];
+      tabs.querySelectorAll('.svc-tab').forEach((b, k) => {
+        const on = k === n;
+        b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1;
+        b.classList.toggle('bg-lime-400', on); b.classList.toggle('text-ink', on); b.classList.toggle('border-lime-400', on);
+      });
+      panel.setAttribute('aria-labelledby', 'tab-' + n);
+      panel.innerHTML = `
+        <div class="flex items-start justify-between gap-6">
+          <span class="grid h-20 w-20 place-items-center rounded-3xl bg-peri-50 p-4"><img src="${ico(s)}" alt="" class="h-full w-full object-contain" width="48" height="48"></span>
+          <a href="${B + s.u}" class="grid h-12 w-12 place-items-center rounded-full bg-ink text-white transition hover:bg-peri-600" aria-label="Learn more about ${esc(s.t)}"><span class="-rotate-45">${arrow}</span></a>
+        </div>
+        <h3 class="mt-8 text-3xl font-semibold tracking-tight sm:text-4xl">${esc(s.t)}</h3>
+        <p class="mt-4 max-w-xl text-lg leading-relaxed text-ink-500">${esc(s.d)}</p>
+        ${s.s.length ? `<ul class="mt-8 grid gap-x-6 sm:grid-cols-2">${s.s.map(([t, slug]) => `
+          <li><a href="${B + s.u + slug}/" class="flex items-center justify-between gap-3 border-b border-ink/10 py-3.5 font-medium transition hover:text-peri-600">${esc(t)}<span class="text-ink-400">${arrow}</span></a></li>`).join('')}</ul>`
+          : `<a href="tel:+13342790760" class="mt-8 inline-flex items-center gap-3 rounded-full bg-lime-400 px-7 py-4 text-lg font-semibold transition hover:bg-lime-300">Call (334) 279-0760</a>`}`;
+    };
+    tabs.addEventListener('click', e => { const b = e.target.closest('.svc-tab'); if (b) { show(+b.dataset.n); b.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' }); } });
+    tabs.addEventListener('keydown', e => {
+      if (!['ArrowDown','ArrowRight','ArrowUp','ArrowLeft'].includes(e.key)) return;
+      e.preventDefault();
+      const cur = +(document.activeElement.dataset.n || 0), dir = ['ArrowDown','ArrowRight'].includes(e.key) ? 1 : -1;
+      const nx = (cur + dir + services.length) % services.length;
+      show(nx); $('#tab-' + nx).focus();
+    });
+    show(0);
+
+    // Mega menu (desktop)
+    $('#megaGrid').innerHTML = services.filter(s => s.s.length).map(s => `
+      <div class="rounded-3xl p-5 transition hover:bg-mist">
+        <a href="${B + s.u}" class="flex items-center gap-3 font-semibold">
+          <span class="grid h-10 w-10 place-items-center rounded-xl bg-peri-50 p-2"><img src="${ico(s)}" alt="" class="h-full w-full object-contain" width="24" height="24"></span>${esc(s.t)}
+        </a>
+        <ul class="mt-3 space-y-1.5 pl-[3.25rem] text-sm text-ink-500">${s.s.slice(0, 4).map(([t, slug]) => `<li><a href="${B + s.u + slug}/" class="hover:text-peri-600">${esc(t)}</a></li>`).join('')}</ul>
+      </div>`).join('');
+    const mega = $('#mega'), megaBtn = $('#megaBtn'), caret = $('#megaCaret');
+    let megaTimer;
+    const setMega = open => { mega.classList.toggle('open', open); megaBtn.setAttribute('aria-expanded', open); caret.classList.toggle('rotate-180', open); };
+    megaBtn.addEventListener('click', () => setMega(!mega.classList.contains('open')));
+    [megaBtn, mega].forEach(el => {
+      el.addEventListener('mouseenter', () => { clearTimeout(megaTimer); if (matchMedia('(hover:hover)').matches) setMega(true); });
+      el.addEventListener('mouseleave', () => { megaTimer = setTimeout(() => setMega(false), 180); });
+    });
+    document.addEventListener('click', e => { if (!e.target.closest('#mega, #megaBtn')) setMega(false); });
+
+    // Drawer (mobile + md)
+    const drawer = $('#drawer'), menuBtn = $('#menuBtn');
+    const setDrawer = open => {
+      drawer.classList.toggle('open', open);
+      drawer.setAttribute('aria-hidden', !open);
+      menuBtn.setAttribute('aria-expanded', open);
+      document.body.style.overflow = open ? 'hidden' : '';
+      if (open) setTimeout(() => drawer.querySelector('[data-close]:not(#drawerScrim)').focus(), 50); else menuBtn.focus({ preventScroll: true });
+    };
+    menuBtn.addEventListener('click', () => setDrawer(true));
+    drawer.addEventListener('click', e => { if (e.target.closest('[data-close]') || e.target.closest('a[href^="#"]')) setDrawer(false); });
+    document.addEventListener('keydown', e => {
+      if (e.key !== 'Escape') return;
+      if (drawer.classList.contains('open')) setDrawer(false);
+      setMega(false);
+    });
+    $('#accList').innerHTML = services.map(s => `
+      <li><a href="${B + s.u}" class="flex items-center gap-3 rounded-2xl bg-mist p-3 transition hover:bg-peri-50">
+        <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-white p-2"><img src="${ico(s)}" alt="" class="h-full w-full object-contain" width="24" height="24"></span>${esc(s.t)}</a></li>`).join('');
+    const accBtn = $('#accBtn'), accBody = $('#accBody');
+    accBtn.addEventListener('click', () => {
+      const open = accBody.classList.toggle('open');
+      accBtn.setAttribute('aria-expanded', open);
+      $('#accIcon').classList.toggle('rotate-45', open);
+    });
+
+    /* ---------- Office hours (from /contact/) + live open status ---------- */
+    const hours = [ // index = JS day (0 Sun)
+      null, [8, 17], [8, 17], [9, 17], [8, 15.5], [8, 12], null
+    ];
+    const names = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+    const fmt = h => { const hr = Math.floor(h), m = Math.round((h - hr) * 60), ap = hr >= 12 ? 'PM' : 'AM'; return `${((hr + 11) % 12) + 1}${m ? ':' + String(m).padStart(2, '0') : ''} ${ap}`; };
+    const range = d => hours[d] ? `${fmt(hours[d][0])} – ${fmt(hours[d][1])}` : 'Closed';
+    let now;
+    try {
+      const p = Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone: 'America/Chicago', weekday: 'short', hour: 'numeric', minute: 'numeric', hourCycle: 'h23' }).formatToParts(new Date()).map(x => [x.type, x.value]));
+      now = { d: ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday), h: +p.hour + (+p.minute) / 60 };
+    } catch (e) { const d = new Date(); now = { d: d.getDay(), h: d.getHours() + d.getMinutes() / 60 }; }
+    const today = hours[now.d], isOpen = today && now.h >= today[0] && now.h < today[1];
+    let nextTxt = '';
+    if (!isOpen) {
+      for (let k = 0; k < 7; k++) {
+        const d = (now.d + k) % 7;
+        if (hours[d] && (k > 0 || now.h < hours[d][0])) { nextTxt = `Opens ${k === 0 ? 'today' : k === 1 ? 'tomorrow' : names[d]} at ${fmt(hours[d][0])}`; break; }
+      }
+    }
+    const dot = `<span class="h-2 w-2 rounded-full ${isOpen ? 'bg-lime-400' : 'bg-orange-400'}"></span>`;
+    const status = isOpen ? `Open now · until ${fmt(today[1])}` : (nextTxt || 'Closed now');
+    $$('.open-pill').forEach(el => el.innerHTML = dot + esc(status));
+    $$('.open-text').forEach(el => el.textContent = status);
+    $$('.open-dot').forEach(el => { el.classList.remove('bg-ink-400'); el.classList.add(isOpen ? 'bg-lime-500' : 'bg-orange-400'); });
+    $$('.today-hours').forEach(el => el.textContent = `${names[now.d]}: ${range(now.d)}`);
+    const order = [1, 2, 3, 4, 5, 6, 0];
+    $('#hoursList').innerHTML = order.map(d => `
+      <div class="flex justify-between gap-4 py-2.5 ${d === now.d ? 'font-semibold text-white' : 'text-white/80'}">
+        <dt>${names[d]}${d === now.d ? ' <span class="ml-1 rounded-full bg-lime-400 px-2 py-0.5 text-xs text-ink">Today</span>' : ''}</dt><dd class="whitespace-nowrap">${range(d)}</dd>
+      </div>`).join('');
+    $('#footHours').innerHTML = order.map(d => `
+      <div class="flex justify-between gap-4 ${d === now.d ? 'text-white' : ''}"><dt>${names[d].slice(0, 3)}</dt><dd class="whitespace-nowrap">${range(d)}</dd></div>`).join('');
+
+    /* ---------- Marquee ---------- */
+    const mq = ['Dental exams','Teeth whitening','Porcelain veneers','Dental implants','Root canal therapy','Emergency dentistry','Dentures & partials','Gum care','Crowns & bridges'];
+    const mqHtml = mq.map(t => `<span>${esc(t)}</span><span class="text-peri-500">✳</span>`).join('');
+    $('#marquee').innerHTML = mqHtml + mqHtml;
+
+    /* ---------- Doctors (from /our-staff/) ---------- */
+    const doctors = [
+      ['Dr. Amy Morrison Anderson','DMD, PC','2023/05/amy-anderson.webp','Joined the practice in 2005. Especially enjoys cosmetic work such as veneers and is a member of several dental associations.'],
+      ['Dr. Jay L. Robertson','DMD, PC','2023/05/jay-robertson.webp','Joined in 2008. A Montgomery native who serves on the Montgomery Quarterback Club board and loves local sports.'],
+      ['Dr. John A. Buettner','DMD','2023/05/john-buettner.webp','Practicing since 1986 and an honors graduate of dental school. A long-time supporter of the PSIF program for public safety officers.']
+    ];
+    $('#doctorGrid').innerHTML = doctors.map(([n, c, img, bio], k) => `
+      <article class="reveal group overflow-hidden rounded-[2rem] bg-white ${k === 2 ? 'sm:col-span-2 lg:col-span-1' : ''}" style="--d:${k * 100}ms">
+        <div class="relative aspect-[4/5] overflow-hidden bg-peri-100 ${k === 2 ? 'sm:aspect-[16/9] lg:aspect-[4/5]' : ''}">
+          <img src="${U(img)}" alt="${esc(n)}" class="h-full w-full object-cover object-top transition duration-700 group-hover:scale-[1.04]" width="800" height="1000" loading="lazy" decoding="async">
+          <span class="absolute left-4 top-4 rounded-full bg-white/90 px-3 py-1.5 text-sm font-semibold backdrop-blur">${esc(c)}</span>
+        </div>
+        <div class="p-7"><h3 class="text-2xl font-semibold tracking-tight">${esc(n)}</h3><p class="mt-3 leading-relaxed text-ink-500">${esc(bio)}</p></div>
+      </article>`).join('');
+
+    /* ---------- Team (full-size originals, fallback to WP size) ---------- */
+    const team = [
+      ['Kristi Mitchell','Office Manager','2023/06/IMG_0836.webp'],
+      ['Amber Wallace','Receptionist','2024/11/Amber-Wallace-768x1024.webp'],
+      ['Connie Perry','Hygienist','2023/06/IMG_0826-768x1024.webp'],
+      ['Kai Carroll','Dental Assistant','2024/11/Kai-Carroll-768x1024.webp'],
+      ['Kellie Oates','Hygienist','2023/06/IMG_0828-768x1024.webp'],
+      ['Kelly Boothe','Hygienist','2023/06/IMG_0825-768x1024.webp'],
+      ['Kimberly Summerlin','Hygienist','2023/06/IMG_0824-768x1024.webp'],
+      ['Sarah Black','Treatment Coordinator','2023/06/IMG_0839-767x1024.webp'],
+      ['Summer Mayo','Hygienist','2023/09/IMG_0832-768x1024.webp'],
+      ['Sydney Maness','Dental Assistant','2023/10/Sydney-Maness-768x1024.webp'],
+      ['Vickie King','Hygienist','2023/09/IMG_0827-768x1024.webp']
+    ];
+    const full = p => p.replace(/-\d+x\d+(\.\w+)$/, '$1');
+    const track = $('#teamTrack');
+    track.innerHTML = team.map(([n, r, p]) => `
+      <figure class="team-card group w-[68vw] max-w-[280px] shrink-0 snap-start sm:w-[40vw] md:w-[30vw]">
+        <div class="aspect-[3/4] overflow-hidden rounded-[1.75rem] bg-peri-100">
+          <img src="${U(full(p))}" data-fallback="${U(p)}" alt="${esc(n)}, ${esc(r)}" class="h-full w-full object-cover transition duration-700 group-hover:scale-[1.04]" width="768" height="1024" loading="lazy" decoding="async">
+        </div>
+        <figcaption class="mt-4 px-1"><span class="block text-lg font-semibold">${esc(n)}</span><span class="text-ink-500">${esc(r)}</span></figcaption>
+      </figure>`).join('');
+    track.querySelectorAll('img[data-fallback]').forEach(img => img.addEventListener('error', () => { if (img.src !== img.dataset.fallback) img.src = img.dataset.fallback; }));
+    const slide = (el, sel, dir, n = 2) => { const c = el.querySelector(sel); if (c) el.scrollBy({ left: dir * (c.offsetWidth + 20) * n, behavior: 'smooth' }); };
+    $('#teamPrev').addEventListener('click', () => slide(track, '.team-card', -1));
+    $('#teamNext').addEventListener('click', () => slide(track, '.team-card', 1));
+    track.addEventListener('keydown', e => { if (e.key === 'ArrowRight') slide(track, '.team-card', 1); if (e.key === 'ArrowLeft') slide(track, '.team-card', -1); });
+
+    /* Team autoplay: advance one card every 3.5s, loop at the end, pause on hover/touch/focus or when off-screen */
+    (() => {
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      let paused = false, visible = false, timer;
+      const tick = () => {
+        if (paused || !visible || document.hidden) return;
+        const atEnd = track.scrollLeft + track.clientWidth >= track.scrollWidth - 8;
+        atEnd ? track.scrollTo({ left: 0, behavior: 'smooth' }) : slide(track, '.team-card', 1, 1);
+      };
+      const restart = () => { clearInterval(timer); timer = setInterval(tick, 3500); };
+      const pause = () => { paused = true; };
+      const resume = () => { paused = false; restart(); };
+      track.addEventListener('mouseenter', pause);
+      track.addEventListener('mouseleave', resume);
+      track.addEventListener('touchstart', pause, { passive: true });
+      track.addEventListener('touchend', () => setTimeout(resume, 4000), { passive: true });
+      track.addEventListener('focusin', pause);
+      track.addEventListener('focusout', resume);
+      ['#teamPrev', '#teamNext'].forEach(s => $(s).addEventListener('click', restart));
+      new IntersectionObserver(([e]) => { visible = e.isIntersecting; }, { threshold: 0.25 }).observe(track);
+      restart();
+    })();
+
+    /* ---------- Reviews (real testimonials from the current site) ---------- */
+    const reviews = [
+      { q: 'My family and I have finally found a family dentistry that has the skill, quality, innovation and compassion we desire. I actually smile leaving the dentist office now. This is thanks to Montgomery Dentistry.', n: 'Jerome Johnson', tag: 'Family patient', tone: 'bg-white', wide: true },
+      { q: 'I love Montgomery Dentistry! I have never been more glad to smile and show my new dental work.', n: 'Makeda Thurman', tag: 'Patient', tone: 'bg-lime-400' },
+      { q: 'Everything was explained to me step-by-step, and I felt right at home.', n: 'Dawn Brown', tag: 'Crowns patient', tone: 'bg-peri-100' }
+    ];
+    const initials = n => n.split(' ').map(w => w[0]).join('');
+    $('#revTrack').innerHTML = reviews.map((r, k) => `
+      <figure class="rev-card reveal flex w-[85vw] max-w-[420px] shrink-0 snap-center flex-col justify-between rounded-[2rem] p-7 sm:p-9 md:w-auto md:max-w-none ${r.tone} ${r.wide ? 'md:col-span-2' : ''}" style="--d:${k * 100}ms">
+        <div>
+          <span class="font-serif text-6xl leading-none text-peri-500" aria-hidden="true">“</span>
+          <blockquote class="mt-2 ${r.wide ? 'text-[clamp(1.35rem,2.4vw,2rem)]' : 'text-xl'} font-medium leading-snug tracking-tight">${esc(r.q)}</blockquote>
+        </div>
+        <figcaption class="mt-8 flex items-center gap-3">
+          <span class="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-ink font-semibold text-white">${esc(initials(r.n))}</span>
+          <span><span class="block font-semibold">${esc(r.n)}</span><span class="text-sm text-ink-500">${esc(r.tag)}</span></span>
+        </figcaption>
+      </figure>`).join('');
+    const rev = $('#revTrack');
+    $('#revPrev').addEventListener('click', () => slide(rev, '.rev-card', -1, 1));
+    $('#revNext').addEventListener('click', () => slide(rev, '.rev-card', 1, 1));
+
+    /* ---------- Blog ---------- */
+    const posts = [
+      ['Emergency Dentistry in Montgomery: What Counts as Urgent and What to Do Now','Nov 23, 2026','emergency-dentistry-montgomery-urgent-care-guide','Emergency','bg-ink text-white','lg:col-span-3'],
+      ['Crowns vs. Fillings vs. Veneers: Which Restoration is Right for Your Tooth?','Nov 12, 2026','crowns-vs-fillings-vs-veneers','Restorations','bg-peri-500 text-white','lg:col-span-3'],
+      ['Family Dentistry for Kids: Age-by-Age Smile Care in Montgomery','Oct 16, 2026','family-dentistry-kids-teeth-montgomery','Family care','bg-white','lg:col-span-2'],
+      ['Your First Visit Made Easy: What to Expect at a Montgomery Dental Cleaning','Oct 5, 2026','montgomery-dental-cleaning-what-to-expect','Cleanings','bg-lime-400','lg:col-span-2'],
+      ['Tackle Your Cavities Before Game Day with a Winning Smile','Sep 3, 2026','tackle-your-cavities-before-game-day-with-a-winning-smile','Prevention','bg-white','md:col-span-2 lg:col-span-2']
+    ];
+    $('#blogGrid').innerHTML = posts.map(([t, d, s, c, tone, span], k) => `
+      <a href="${B}/${s}/" class="reveal group flex min-h-[240px] flex-col justify-between rounded-[2rem] p-7 transition hover:-translate-y-1 hover:shadow-soft sm:p-8 ${tone} ${span}" style="--d:${k * 60}ms">
+        <div class="flex items-center justify-between gap-3 text-sm">
+          <span class="rounded-full border px-3 py-1 font-medium opacity-80" style="border-color:color-mix(in srgb,currentColor 30%,transparent)">${esc(c)}</span>
+          <time class="opacity-70">${esc(d)}</time>
+        </div>
+        <div class="mt-10 flex items-end justify-between gap-6">
+          <h3 class="text-xl font-semibold leading-tight tracking-tight sm:text-2xl [text-wrap:balance]">${esc(t)}</h3>
+          <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full border transition group-hover:rotate-[-45deg]" style="border-color:color-mix(in srgb,currentColor 30%,transparent)">${arrow}</span>
+        </div>
+      </a>`).join('');
+
+    /* ---------- Booking widget (4 steps) ---------- */
+    if (matchMedia('(min-width: 1024px)').matches) $('#hoursBox').open = true;
+    const pick = [
+      ...services.map(s => ({ v: s.t, ic: ico(s) })),
+      { v: 'Not sure / other', ic: null }
+    ];
+    $('#svcPick').innerHTML = pick.map(p => `
+      <label class="cursor-pointer">
+        <input type="radio" name="reason" value="${esc(p.v)}" class="peer sr-only">
+        <span class="flex h-full flex-col gap-4 rounded-2xl border border-ink/15 p-4 transition hover:border-ink/40 peer-checked:border-peri-500 peer-checked:bg-peri-50 peer-checked:ring-2 peer-checked:ring-peri-500 peer-focus-visible:ring-4 peer-focus-visible:ring-peri-200 sm:p-5">
+          <span class="grid h-12 w-12 place-items-center rounded-xl bg-mist p-2.5">${p.ic ? `<img src="${p.ic}" alt="" class="h-full w-full object-contain" width="28" height="28">` : '<svg class="h-6 w-6 text-ink-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17h.01"/></svg>'}</span>
+          <span class="text-[15px] font-semibold leading-snug">${esc(p.v)}</span>
+        </span>
+      </label>`).join('');
+
+    // Dates: next 21 days in clinic time, closed days disabled
+    const base = new Date(); base.setHours(12, 0, 0, 0);
+    const offset = (now.d - base.getDay() + 7) % 7; // align to clinic weekday
+    const dates = Array.from({ length: 21 }, (_, k) => { const d = new Date(base); d.setDate(base.getDate() + offset + k + 1); return d; });
+    const mon = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    const strip = $('#dateStrip');
+    strip.innerHTML = dates.map((d, k) => {
+      const open = !!hours[d.getDay()];
+      return `<label class="date-chip shrink-0 snap-start ${open ? 'cursor-pointer' : 'cursor-not-allowed'}" data-k="${k}">
+        <input type="radio" name="date" value="${k}" class="peer sr-only" ${open ? '' : 'disabled'}>
+        <span class="flex w-[4.5rem] flex-col items-center rounded-2xl border border-ink/15 py-3 transition peer-checked:border-ink peer-checked:bg-ink peer-checked:text-white peer-focus-visible:ring-4 peer-focus-visible:ring-peri-200 ${open ? 'hover:border-ink/40' : 'border-dashed opacity-40'}">
+          <span class="text-xs font-medium opacity-70">${names[d.getDay()].slice(0, 3)}</span>
+          <span class="mt-1 text-2xl font-semibold tracking-tight">${d.getDate()}</span>
+          <span class="text-xs opacity-70">${open ? mon[d.getMonth()] : 'Closed'}</span>
+        </span>
+      </label>`;
+    }).join('');
+    const updMonth = () => {
+      const chips = [...strip.children], left = strip.scrollLeft;
+      const first = chips.find(c => c.offsetLeft + c.offsetWidth > left + 20) || chips[0];
+      const d = dates[+first.dataset.k];
+      $('#monthLabel').textContent = d.toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
+      $('#dPrev').disabled = left < 5;
+      $('#dNext').disabled = left + strip.clientWidth >= strip.scrollWidth - 5;
+    };
+    strip.addEventListener('scroll', updMonth, { passive: true });
+    $('#dPrev').addEventListener('click', () => strip.scrollBy({ left: -strip.clientWidth * 0.8, behavior: 'smooth' }));
+    $('#dNext').addEventListener('click', () => strip.scrollBy({ left: strip.clientWidth * 0.8, behavior: 'smooth' }));
+
+    // Time slots from office hours (30 min), last slot 30 min before close
+    const slotBtn = h => `<label class="cursor-pointer"><input type="radio" name="time" value="${fmt(h)}" class="peer sr-only"><span class="block whitespace-nowrap rounded-xl border border-ink/15 px-2 py-3 text-center text-sm font-semibold transition hover:border-ink/40 peer-checked:border-peri-500 peer-checked:bg-peri-500 peer-checked:text-white peer-focus-visible:ring-4 peer-focus-visible:ring-peri-200">${fmt(h)}</span></label>`;
+    const renderSlots = k => {
+      const d = dates[k], [o, c] = hours[d.getDay()], slots = [];
+      for (let h = o; h <= c - 0.5; h += 0.5) slots.push(h);
+      const am = slots.filter(h => h < 12), pm = slots.filter(h => h >= 12);
+      const group = (label, arr) => arr.length ? `<div><p class="mb-3 text-sm font-semibold">${label} <span class="font-normal text-ink-400">· ${arr.length} times</span></p><div class="grid grid-cols-3 gap-2 sm:grid-cols-4 lg:grid-cols-6">${arr.map(slotBtn).join('')}</div></div>` : '';
+      $('#slotWrap').innerHTML = `<p class="mb-5 font-semibold">${esc(d.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' }))}</p>
+        <div class="space-y-6">${group('Morning', am)}${group('Afternoon', pm)}</div>
+        <label class="mt-5 flex cursor-pointer items-center gap-3 text-sm text-ink-500"><input type="radio" name="time" value="Any time" class="h-5 w-5 accent-[#5f66f0]"> I'm flexible — any time that day</label>`;
+    };
+    strip.addEventListener('change', e => { if (e.target.name === 'date') renderSlots(+e.target.value); updSummary(); });
+
+    // Phone auto-format
+    const ph = $('#bookForm').phone;
+    ph.addEventListener('input', () => {
+      const n = ph.value.replace(/\D/g, '').replace(/^1/, '').slice(0, 10);
+      ph.value = n.length > 6 ? `(${n.slice(0, 3)}) ${n.slice(3, 6)}-${n.slice(6)}` : n.length > 3 ? `(${n.slice(0, 3)}) ${n.slice(3)}` : n;
+    });
+
+    const form = $('#bookForm'), steps = $$('.step'), msg = $('#formMsg');
+    const stepNames = ['Service', 'Date & time', 'Your details', 'Review'];
+    let cur = 0;
+    const val = n => (new FormData(form).get(n) || '').toString().trim();
+    const dateTxt = () => { const k = val('date'); return k === '' ? '' : dates[+k].toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' }); };
+    const updSummary = () => {
+      const bits = [val('reason'), dateTxt(), val('time')].filter(Boolean);
+      $('#miniSum').textContent = bits.join(' · ');
+    };
+    form.addEventListener('change', updSummary);
+    const err = t => { msg.textContent = t; msg.className = 'mt-6 rounded-2xl bg-red-50 px-4 py-3 text-sm font-medium text-red-700'; };
+    const check = n => {
+      if (n === 0) {
+        if (!val('reason')) return err('Please choose what you need help with.'), false;
+        if (!val('patient')) return err('Please tell us whether you are a new or existing patient.'), false;
+      }
+      if (n === 1) {
+        if (val('date') === '') return err('Please pick a preferred date.'), false;
+        if (!val('time')) return err('Please pick a preferred time, or choose "any time".'), false;
+      }
+      if (n === 2) {
+        for (const f of ['first', 'last']) if (!val(f)) { err('Please enter your first and last name.'); form[f].focus(); return false; }
+        if (val('phone').replace(/\D/g, '').length !== 10) { err('Please enter a 10-digit phone number.'); form.phone.focus(); return false; }
+        if (!form.email.checkValidity() || !val('email')) { err('Please enter a valid email address.'); form.email.focus(); return false; }
+      }
+      return true;
+    };
+    const go = n => {
+      cur = n;
+      steps.forEach((s, k) => s.classList.toggle('hidden', k !== n));
+      $$('.bar > span').forEach((b, k) => b.style.width = k < n ? '100%' : k === n ? '50%' : '0');
+      $('#stepNum').textContent = n + 1; $('#stepName').textContent = stepNames[n];
+      $('#backBtn').classList.toggle('invisible', n === 0);
+      $('#nextLabel').textContent = n === 3 ? 'Send request' : 'Continue';
+      msg.classList.add('hidden');
+      if (n === 1) updMonth();
+      if (n === 3) {
+        const card = (label, v, step, wide) => `<div class="rounded-2xl bg-mist p-4 ${wide ? 'sm:col-span-2' : ''}"><div class="flex items-center justify-between gap-3"><p class="text-xs font-semibold text-ink-500">${label}</p><button type="button" class="edit text-xs font-semibold text-peri-600 hover:underline" data-go="${step}">Edit</button></div><p class="mt-1 break-words font-semibold">${esc(v)}</p></div>`;
+        $('#summary').innerHTML =
+          card('Service', val('reason'), 0) + card('Patient', val('patient').startsWith('Yes') ? 'Existing patient' : 'New patient', 0) +
+          card('Preferred date', dateTxt(), 1) + card('Preferred time', val('time'), 1) +
+          card('Name', `${val('first')} ${val('last')}`, 2) + card('Phone', val('phone'), 2) +
+          card('Email', val('email'), 2, true) + (val('notes') ? card('Notes', val('notes'), 2, true) : '') +
+          `<p class="text-sm text-ink-500 sm:col-span-2">This is a request, not a confirmed appointment. We'll contact you to confirm.</p>`;
+      }
+      const card = $('#bookCard');
+      if (card.getBoundingClientRect().top < 0) card.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+    $('#summary').addEventListener('click', e => { const b = e.target.closest('.edit'); if (b) go(+b.dataset.go); });
+    $('#backBtn').addEventListener('click', () => go(Math.max(0, cur - 1)));
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      if (cur < 3) { if (check(cur)) go(cur + 1); return; }
+      // Design preview: no backend connected — nothing is sent.
+      steps.forEach(s => s.classList.add('hidden'));
+      $('#formNav').classList.add('hidden');
+      $('#doneState').classList.remove('hidden');
+      $$('.bar > span').forEach(b => b.style.width = '100%');
+    });
+    $('#restartBtn').addEventListener('click', () => {
+      form.reset(); $('#slotWrap').innerHTML = '<p class="text-sm text-ink-500">Select a date to see available times.</p>';
+      $('#doneState').classList.add('hidden'); $('#formNav').classList.remove('hidden'); updSummary(); go(0);
+    });
+    go(0);
+
+    /* ---------- Header + reveal ---------- */
+    const shell = $('#navShell');
+    const onScroll = () => shell.classList.toggle('bg-white', scrollY > 40);
+    addEventListener('scroll', onScroll, { passive: true }); onScroll();
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    $$('.reveal').forEach(el => io.observe(el));
+  }
+  </script>
+</body>
+</html>
